@@ -1,0 +1,22 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-name="Sun TV" group-title="Sun Network",Sun TV
+http://103.3.229.147:8084/r_suntv/01.m3u8
+
+#EXTINF:-1 tvg-name="Sun Music" group-title="Sun Network",Sun Music
+http://103.3.229.147:8084/r_sunmusic/01.m3u8
+
+#EXTINF:-1 tvg-name="Sun News" group-title="Sun Network",Sun News
+http://103.3.229.147:8084/r_sunnews/01.m3u8 :contentReference[oaicite:1]{index=1}
+
+#EXTINF:-1 tvg-name="Zee Tamil" group-title="Zee Network",Zee Tamil
+https://beastplayer.tk/LiveTv/DenTv/master.m3u8?id=4656 :contentReference[oaicite:2]{index=2}
+
+#EXTINF:-1 tvg-name="Zee Thirai" group-title="Zee Network",Zee Thirai
+https://beastplayer.tk/LiveTv/DenTv/master.m3u8?id=5489 :contentReference[oaicite:3]{index=3}
+
+#EXTINF:-1 tvg-name="News 7 Tamil" group-title="Tamil News",News 7 Tamil
+http://210.210.155.37/uq2663/h/h08/01.m3u8 :contentReference[oaicite:4]{index=4}
+
+#EXTINF:-1 tvg-name="Puthiya Thalaimurai" group-title="Tamil News",Puthiya Thalaimurai
+https://live.wmncdn.net/ptlive/smil:ptlive.smil/playlist.m3u8 :contentReference[oaicite:5]{index=5}
